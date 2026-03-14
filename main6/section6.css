@@ -1,0 +1,114 @@
+#section6 {
+    padding: 1% 0px;
+}
+
+.section6-div-main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section6-div h1 {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 48px;
+}
+
+.section6-body {
+    padding: 3% 0px;
+}
+
+.section6-first {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section6-text {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.section6-text h1 {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 32px;
+    width: 650px;
+}
+
+.section6-text p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    width: 600px;
+}
+
+.section6-text ul li {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+}
+
+.section6-second {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section6-text2 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.section6-text2 h1 {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 32px;
+    width: 530px;
+}
+
+.section6-text2 p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    width: 600px;
+}
+
+.section6-text2 ul li {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+}
+
+.section6-three {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section6-text3 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.section6-text3 h1 {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 32px;
+    width: 630px;
+}
+
+.section6-text3 p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    width: 600px;
+}
+
+.section6-text3 ul li {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+}

@@ -1,0 +1,15 @@
+#section2 {
+    padding: 9% 0px;
+}
+
+.section2-div-main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+
+.section2-first {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}

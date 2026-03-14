@@ -1,0 +1,284 @@
+#section4 {
+    padding: 4% 0px;
+}
+
+.section4-div-main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 3% 0px;
+}
+
+.section4-first {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section4-first-text h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 38px;
+}
+
+.section4-first-text h2 {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+    width: 650px;
+}
+
+.section4-first-text p {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section4-first-text small {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    width: 650px;
+}
+
+.section4-first-text {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-right: 560px;
+}
+
+.section4-first-text h3 {
+    color: rgba(169, 96, 171, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+
+.section4-second {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3% 0px;
+}
+
+.section4-second-text h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 38px;
+}
+
+.section4-second-text h2 {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+    width: 650px;
+}
+
+.section4-second-text p {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section4-second-text small {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    width: 650px;
+}
+
+.section4-second-text {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-right: 560px;
+}
+
+.section4-second-text h3 {
+    color: rgba(169, 96, 171, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+
+.section4-three {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3% 0px;
+}
+
+.section4-three-text h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 38px;
+}
+
+.section4-three-text h2 {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+    width: 650px;
+}
+
+.section4-three-text p {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section4-three-text small {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    width: 650px;
+}
+
+.section4-three-text {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-right: 560px;
+}
+
+.section4-three-text h3 {
+    color: rgba(169, 96, 171, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+
+.section4-four {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3% 0px;
+}
+
+.section4-four-text h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 38px;
+}
+
+.section4-four-text h2 {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+    width: 650px;
+}
+
+.section4-four-text p {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section4-four-text small {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    width: 650px;
+}
+
+.section4-four-text {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-right: 560px;
+}
+
+.section4-four-text h3 {
+    color: rgba(169, 96, 171, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+
+.section4-five {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3% 0px;
+}
+
+.section4-five-text h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 38px;
+}
+
+.section4-five-text h2 {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+    width: 650px;
+}
+
+.section4-five-text p {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section4-five-text small {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    width: 650px;
+}
+
+.section4-five-text {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-right: 560px;
+}
+
+.section4-five-text h3 {
+    color: rgba(169, 96, 171, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+
+.section4-six {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3% 0px;
+}
+
+.section4-six-text h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 38px;
+}
+
+.section4-six-text h2 {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+    width: 650px;
+}
+
+.section4-six-text p {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section4-six-text small {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    width: 650px;
+}
+
+.section4-six-text {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-right: 560px;
+}
+
+.section4-six-text h3 {
+    color: rgba(169, 96, 171, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}

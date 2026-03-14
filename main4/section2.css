@@ -1,0 +1,155 @@
+#section2 {
+    padding: 6% 0px;
+}
+
+.section2-div-main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section2-2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section2-2-first {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.section2-2-text p {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+}
+
+.section2-2-text small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+}
+
+.section2-2-second {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.section2-2-text2 p {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+}
+
+.section2-2-text2 small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+}
+
+.section2-4 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6% 0px;
+}
+
+.section2-4-first {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.section2-4-text p {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+}
+
+.section2-4-text small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+}
+
+.section2-4-second {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.section2-4-text2 p {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+}
+
+.section2-4-text2 small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+}
+
+.section2-6 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3% 0px;
+}
+
+.section2-6-first {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.section2-6-text p {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+}
+
+.section2-6-text small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+}
+
+.section2-6-second {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.section2-6-text2 p {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+}
+
+.section2-6-text2 small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+}
+
+.section2-7-first {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 3% 0px;
+}
+
+.section2-7-text p {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+}
+
+.section2-7-text small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+}

@@ -1,0 +1,100 @@
+#section8 {
+    padding: 26% 0px;
+}
+
+.section8-main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section8-div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.section8-div a {
+    text-decoration: none;
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+}
+
+.section8-div h1 {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 52px;
+    width: 1000px;
+}
+
+.section8-div-text {
+    padding: 4% 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.section8-first p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+}
+
+.section8-first h1 {
+    color: rgba(121, 7, 123, 1);
+    font-weight: 500;
+}
+
+.section8-first {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section8-second p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+}
+
+.section8-second h1 {
+    color: rgba(121, 7, 123, 1);
+}
+
+.section8-second {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section8-three p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+}
+
+.section8-three h1 {
+    color: rgba(121, 7, 123, 1);
+}
+
+.section8-three {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section8-four p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+}
+
+.section8-four h1 {
+    color: rgba(121, 7, 123, 1);
+}
+
+.section8-four {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}

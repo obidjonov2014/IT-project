@@ -1,0 +1,101 @@
+#section5 {
+    padding: 2% 0px;
+}
+
+.section5-main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section5-div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.section5-div a {
+    text-decoration: none;
+    color: rgba(53, 65, 127, 1);
+    font-size: 22px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.section5-div h1 {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 40px;
+}
+
+.section5-div p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    width: 770px;
+}
+
+.section5-div-text {
+    padding: 5% 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section5-first h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+    width: 500px;
+}
+
+.section5-first p {
+    color: rgba(83, 86, 112, 1);
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 300px;
+}
+
+.section5-first {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.section5-three h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 27px;
+    width: 400px;
+}
+
+.section5-three p {
+    color: rgba(83, 86, 112, 1);
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 250px;
+}
+
+.section5-three {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.section5-four h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 27px;
+    width: 400px;
+}
+
+.section5-four p {
+    color: rgba(83, 86, 112, 1);
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 250px;
+}
+
+.section5-four {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}

@@ -1,0 +1,245 @@
+#section3 {
+    padding: 3% 0px;
+    background-image: url(./unsplash_505eectW54k.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 60vh;
+}
+
+.section3-main-div {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 5% 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+
+.section3-div {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.section3-div a {
+    text-decoration: none;
+    color: rgba(230, 232, 239, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+.section3-div h1 {
+    color: rgba(238, 239, 241, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 54px;
+}
+
+.section3-div p {
+    color: rgba(238, 239, 241, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 19px;
+}
+
+.section3-img {
+    background-color: rgba(238, 239, 241, 1);
+    width: 1100px;
+    height: 860px;
+    padding: 2% 0px;
+    margin-left: 180px;
+}
+
+.section3-first {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3% 0px;
+}
+
+.first-second {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-right: 160px;
+}
+
+.first-second input {
+    height: 50px;
+    width: 400px;
+    border: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.first-first h1 {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+.first-first p {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    width: 350px;
+}
+
+.first-first {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 123px;
+    padding-bottom: 60px;
+    padding: 3% 0px;
+}
+
+.first-second {
+    margin-left: 100px;
+}
+
+.section3-second {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4% 0px;
+}
+
+.second-first {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin-left: 120px;
+}
+
+.second-first h1 {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+.second-first p {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    width: 340px;
+}
+
+.second-second {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin-right: 130px;
+}
+
+.section3-btn button {
+    padding: 10px 33px;
+    border: 2px solid rgba(30, 116, 236, 1);
+    background-color: white;
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 11px;
+}
+
+.section3-btn button:hover {
+    background-color: rgba(30, 116, 236, 1);
+    color: white;
+    border: none;
+    font-size: 13px;
+}
+
+.input {
+    height: 50px;
+    width: 400px;
+    border: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.input:hover {
+    box-shadow: 0px 0px 8px;
+    height: 53px;
+    width: 415px;
+}
+
+.section3-three {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3% 0px;
+}
+
+.three-first {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-left: 120px;
+}
+
+.three-first h1 {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+.three-first p {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+}
+
+.three-second {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin-right: 130px;
+}
+
+.three-three {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    background-color: rgba(230, 232, 239, 1);
+    padding: 4% 0px;
+}
+
+.three-three p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 11px;
+}
+
+.three-three a {
+    color: rgba(169, 96, 171, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 11px;
+}
+
+hr {
+    max-width: 850px;
+    margin: 0 auto;
+    color: rgba(221, 221, 226, 1);
+}
+
+.section3-four {
+    padding: 4% 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    max-width: 300px;
+    margin: 0 auto;
+    margin-right: 230px;
+}
+
+.section3-four p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 13px;
+    margin-left: 10px;
+}
+
+.section3-btn2 button {
+    background-color: rgba(30, 116, 236, 1);
+    border: none;
+    color: white;
+    padding: 13px 28px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+}

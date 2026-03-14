@@ -1,0 +1,36 @@
+#section3 {
+    padding: 3% 0px;
+    background-color: rgba(230, 232, 239, 1);
+}
+
+.section3-div-main {
+    max-width: 1400px;
+    padding: 3% 0px;
+    margin: 0 auto;
+}
+
+.section3-div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.section3-div a {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+.section3-div h1 {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 53px;
+}
+
+.section3-main {
+    padding: 5% 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}

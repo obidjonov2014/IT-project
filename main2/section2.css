@@ -1,0 +1,220 @@
+#section2 {
+    padding: 6% 0px;
+}
+
+.section2-div-main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section2-div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section2-text {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.section2-text h1 {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 50px;
+    width: 400px;
+}
+
+.section2-text p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 19px;
+    width: 670px;
+}
+
+.section2-nik p {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+    text-align: center;
+}
+
+.section2-nik small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 19px;
+    margin-left: 32px;
+}
+
+.section2-nik {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.section2-ole p {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+    text-align: center;
+}
+
+.section2-ole small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    margin-left: 140px;
+}
+
+.section2-ole {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.section2-first {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.section2-4-first p {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+    margin-left: 80px;
+}
+
+.section2-4-first small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 51px;
+}
+
+.section2-4-first {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.section2-4-second p {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+    margin-left: 80px;
+}
+
+.section2-4-second small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 15px;
+}
+
+.section2-4-second {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.section2-4-three p {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+    margin-left: 80px;
+}
+
+.section2-4-three small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 13px;
+}
+
+.section2-4-three {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.section2-4-four p {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+    margin-left: 80px;
+}
+
+.section2-4-four small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+
+}
+
+.section2-4-four {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.section2-div-4 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section2-body-div {
+    padding: 7% 0px;
+}
+
+.section2-4-five p {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+    margin-left: 80px;
+}
+
+.section2-4-five small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 72px;
+}
+
+.section2-4-five {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.section2-4-six p {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+    margin-left: 80px;
+}
+
+.section2-4-six small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    margin-left: 38px;
+}
+
+.section2-4-six {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.section2-div-2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 4% 0px;
+    margin-right: 720px;
+    gap: 30px;
+}

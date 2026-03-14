@@ -1,0 +1,116 @@
+#section5 {
+    padding: 8% 0px;
+}
+
+.section5-div-main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section5-div {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.section5-div h1 {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 45px;
+    width: 300px;
+}
+
+.section5-div p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    width: 600px;
+}
+
+.section5-main {
+    padding: 8% 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section5-first {
+    width: 415px;
+    height: 560px;
+    background-color: rgba(248, 249, 249, 1);
+}
+
+.section5-first-text h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section5-first-text small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    width: 350px;
+}
+
+.section5-first-text {
+    padding: 6% 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 30px;
+}
+
+.section5-second {
+    width: 415px;
+    height: 560px;
+    background-color: rgba(248, 249, 249, 1);
+}
+
+.section5-second-text h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section5-second-text small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    width: 360px;
+}
+
+.section5-second-text {
+    padding: 6% 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 30px;
+}
+
+.section5-three {
+    width: 415px;
+    height: 560px;
+    background-color: rgba(248, 249, 249, 1);
+}
+
+.section5-three-text h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section5-three-text small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    width: 360px;
+}
+
+.section5-three-text {
+    padding: 6% 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 30px;
+}

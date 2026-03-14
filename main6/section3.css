@@ -1,0 +1,71 @@
+#section3 {
+    padding: 8% 0px;
+}
+
+.section3-div-main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section3-div h1 {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 45px;
+}
+
+.section3-first h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 27px;
+}
+
+.section3-first p {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    width: 350px;
+}
+
+.section3-body {
+    padding: 4% 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section3-first {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.section3-text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.section3-second h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 27px;
+}
+
+.section3-second p {
+    color: rgba(117, 120, 141, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    width: 350px;
+}
+
+.section3-second {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.section3-text2 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

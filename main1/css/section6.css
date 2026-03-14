@@ -1,0 +1,35 @@
+#section6 {
+    padding: 5% 0px;
+}
+
+.section6-h a {
+    text-decoration: none;
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 52px;
+}
+
+.section6-h {
+    text-align: center;
+}
+
+.section6-div-main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 3% 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.section6-img {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section6-img2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}

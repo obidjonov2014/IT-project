@@ -1,0 +1,67 @@
+#section2 {
+    padding: 5% 0px;
+}
+
+.section2-div {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2% 0px;
+}
+
+.section2-text {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.section2-text h1 {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 44px;
+}
+
+.section2-text p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 13px;
+    width: 300px;
+}
+
+.section2-btn button {
+    padding: 12px 38px;
+    background-color: white;
+    border: 1px solid rgba(30, 116, 236, 1);
+    color: rgba(30, 116, 236, 1);
+    font-size: 14px;
+}
+
+.section2-btn2 button {
+    padding: 12px 28px;
+    background-color: rgba(30, 116, 236, 1);
+    border: 1px solid rgba(30, 116, 236, 1);
+    color: white;
+    font-size: 14px;
+}
+
+.section2-div-a a {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    font-size: 20px;
+    color: rgba(53, 65, 127, 1);
+}
+
+.section2-div-a {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section2-div-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-right: 45px;
+    gap: 17px;
+}

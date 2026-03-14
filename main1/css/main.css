@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#section1 {
+    padding: 2% 0px;
+    background-image: url(../images/bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+}
+
+.section1-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    text-decoration: none;
+    color: rgb(193, 195, 204);
+    font-size: 18px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+nav {
+    display: flex;
+    gap: 34px;
+}
+nav p{
+    font-size: 22px;
+    color: white;
+}
+.section1-main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 3% 0px;
+}
+
+.section1-text {
+    display: flex;
+    flex-direction: column;
+    gap: 27px;
+    padding: 7% 0px;
+}
+
+.section1-text h1 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 45px;
+    width: 740px;
+}
+
+.section1-text h1 span {
+    color: rgba(30, 116, 236, 1);
+}
+
+.section1-text p {
+    color: rgba(221, 221, 226, 1);
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    width: 530px;
+}
+
+.section1-btn button {
+    background-color: rgba(30, 116, 236, 1);
+    border: 1px solid rgba(30, 116, 236, 1);
+    color: rgba(238, 239, 241, 1);
+    padding: 13px 27px;
+    font-size: 17px;
+}
+
+.section1-btn {
+    padding: 2% 0px;
+}
+
+.section1-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 154px;
+    margin-left: 100px;
+}
+
+.section1-first {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.section1-first h1 {
+    color: white;
+    font-size: 88px;
+}
+
+.section1-first p {
+    color: rgba(238, 239, 241, 1);
+    font-size: 24px;
+}
+
+.section1-second {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.section1-second h1 {
+    color: white;
+    font-size: 88px;
+}
+
+.section1-second p {
+    color: rgba(238, 239, 241, 1);
+    font-size: 24px;
+}
+
+.section1-three {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.section1-three h1 {
+    color: white;
+    font-size: 88px;
+}
+
+.section1-three p {
+    color: rgba(238, 239, 241, 1);
+    font-size: 24px;
+}
+
+.section1-four {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.section1-four h1 {
+    color: white;
+    font-size: 88px;
+}
+
+.section1-four p {
+    color: rgba(238, 239, 241, 1);
+    font-size: 24px;
+}

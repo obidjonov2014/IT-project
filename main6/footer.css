@@ -1,0 +1,124 @@
+#footer1 {
+    background-color: rgba(3, 17, 95, 1);
+}
+
+.footer1-main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 5% 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-first {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.footer-first h1 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 26px;
+}
+
+.footer-first small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: rgba(240, 240, 241, 1);
+}
+
+.footer-first h3 {
+    color: rgba(240, 240, 241, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 19px;
+    width: 287px;
+}
+
+.footer-second {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.footer-second h1 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 26px;
+}
+
+.footer-second small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: rgba(240, 240, 241, 1);
+}
+
+.footer-second h3 {
+    color: rgba(240, 240, 241, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 19px;
+    width: 287px;
+}
+
+.footer1-first {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-bottom: 70px;
+}
+
+.footer1-first p {
+    color: rgba(224, 225, 227, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+.footer1-second {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-bottom: 70px;
+}
+
+.footer1-second p {
+    color: rgba(224, 225, 227, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+.footer1-three {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-bottom: 70px;
+}
+
+.footer1-three p {
+    color: rgba(224, 225, 227, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+.footer-h h1 {
+    color: rgba(240, 240, 241, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-p h1 {
+    color: rgba(240, 240, 241, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.footer-text {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding-bottom: 30px;
+}

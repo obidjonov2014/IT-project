@@ -1,0 +1,276 @@
+#section2 {
+    padding: 7% 0px;
+}
+
+.section2-div-main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section2-div {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.section2-div h1 {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 54px;
+}
+
+.section2-div p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    width: 750px;
+}
+
+.section2-body {
+    padding: 7% 0px;
+}
+
+.section2-body h1 {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+}
+
+.section2-main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 5% 0px;
+}
+
+.section2-first {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.section2-first h1 {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+.section2-first-btn button {
+    background-color: rgba(230, 232, 239, 1);
+    border: 1px solid rgba(230, 232, 239, 1);
+    color: rgba(152, 154, 169, 1);
+    padding: 10px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 10px;
+}
+
+.section2-first-btn button:hover{
+    background-color: white;
+    color: black;
+    box-shadow: 0px 0px 40px;
+}
+
+.section2-first-btn {
+    display: flex;
+    gap: 30px;
+}
+
+.section2-second {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    padding: 5% 0px;
+}
+
+.section2-second h1 {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+.section2-second-btn button {
+    background-color: rgba(230, 232, 239, 1);
+    border: 1px solid rgba(230, 232, 239, 1);
+    color: rgba(152, 154, 169, 1);
+    padding: 10px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 10px;
+}
+
+.section2-second-btn button:hover {
+    background-color: white;
+    color: black;
+    box-shadow: 0px 0px 40px;
+}
+
+.section2-second-btn {
+    display: flex;
+    gap: 20px;
+}
+
+.section2-three {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.section2-three h1 {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 35px;
+}
+
+.section2-three-ul li {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+}
+
+.section2-four {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    padding: 7% 0px;
+}
+
+.section2-four h1 {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 35px;
+}
+
+.section2-four-ul li {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+}
+
+.section2-five {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    padding: 2% 0px;
+}
+
+.section2-five h1 {
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 35px;
+}
+
+.section2-five-ul li {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+}
+
+.section2-img {
+    display: flex;
+    gap: 30px;
+    padding: 3% 0px;
+}
+
+.section2-text {
+    padding: 3% 0px;
+}
+
+.section2-text-first {
+    display: flex;
+    gap: 20px;
+    padding: 4% 0px;
+}
+
+.section2-text-first h1 {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+}
+
+.section2-text-btn button {
+    background-color: rgba(230, 232, 239, 1);
+    border: 1px solid rgba(230, 232, 239, 1);
+    color: rgba(152, 154, 169, 1);
+    padding: 10px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 10px;
+}
+
+.section2-text-btn {
+    display: flex;
+    gap: 10px;
+}
+
+.section2-text-h1 h1{
+    color: rgba(169, 96, 171, 1);
+    font-size: 35px;
+    font-weight: 400;
+    margin-left: 640px;
+}
+
+.section2-text-second {
+    display: flex;
+    gap: 20px;
+    padding: 4% 0px;
+}
+
+.section2-text-second h1 {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+}
+
+.section2-text-btn2 button {
+    background-color: rgba(230, 232, 239, 1);
+    border: 1px solid rgba(230, 232, 239, 1);
+    color: rgba(152, 154, 169, 1);
+    padding: 10px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 10px;
+}
+
+.section2-text-btn2 {
+    display: flex;
+    gap: 10px;
+}
+
+.section2-text-h2 h1{
+    color: rgba(169, 96, 171, 1);
+    font-size: 35px;
+    font-weight: 400;
+    margin-left: 582px;
+}
+
+.section2-text-three {
+    display: flex;
+    gap: 20px;
+    padding: 4% 0px;
+}
+
+.section2-text-three h1 {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 26px;
+    font-weight: 500;
+}
+
+.section2-text-btn3 button {
+    background-color: rgba(230, 232, 239, 1);
+    border: 1px solid rgba(230, 232, 239, 1);
+    color: rgba(152, 154, 169, 1);
+    padding: 10px 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-radius: 10px;
+}
+
+.section2-text-btn3 {
+    display: flex;
+    gap: 10px;
+}
+
+.section2-text-h3 h1{
+    color: rgba(169, 96, 171, 1);
+    font-size: 35px;
+    font-weight: 400;
+    margin-left: 585px;
+}

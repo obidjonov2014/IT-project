@@ -1,0 +1,35 @@
+#section5 {
+    padding: 6% 0px;
+    background-color: rgba(230, 232, 239, 1);
+}
+
+.section5-div-main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section5-div h1 {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 52px;
+    width: 400px;
+}
+
+.section5-first {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section5-div-body {
+    padding: 3% 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.section5-three {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}

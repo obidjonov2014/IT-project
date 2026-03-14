@@ -1,0 +1,60 @@
+#section8 {
+    background-image: url(./Rectangle\ \(3\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    padding: 15% 0px;
+}
+
+.section8-main-div {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section8-div {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.section8-div p{
+    color: rgba(186, 187, 198, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+.section8-div h1 {
+    color: rgba(230, 232, 239, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 50px;
+}
+
+.section8-div ul li{
+    color: rgba(186, 187, 198, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+}
+
+.section8-div small {
+    color: rgba(152, 154, 169, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 19px;
+}
+
+.section8-div small span{
+    color: rgba(221, 221, 226, 1);
+}
+
+.section8-btn button {
+    color: white;
+    background-color: rgba(30, 116, 236, 1);
+    border: none;
+    padding: 14px 24px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+
+.section8-btn {
+    padding: 5.5% 0px;
+}

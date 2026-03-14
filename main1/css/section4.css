@@ -1,0 +1,200 @@
+#section4 {
+    padding: 6% 0px;
+}
+
+.section4-div-main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 5% 0px;
+}
+
+.section4-div-text {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.section4-div-text a {
+    text-decoration: none;
+    color: rgba(53, 65, 127, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 21px;
+    text-align: center;
+}
+
+.section4-div {
+    background-color: rgba(230, 232, 239, 1);
+    height: 50vh;
+    width: 100%;
+}
+
+.section4-div-text h1 {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 42px;
+    text-align: center;
+}
+
+.section4-div-text p {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+    width: 800px;
+    text-align: center;
+    margin-left: 292px;
+}
+
+
+.section4-first p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+    color: rgba(53, 65, 127, 1);
+}
+
+.section4-first small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: rgba(83, 86, 112, 1);
+    width: 400px;
+}
+
+.section4-first-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.section4-3 {
+    padding: 6% 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section4-second p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+    color: rgba(53, 65, 127, 1);
+}
+
+.section4-second small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: rgba(83, 86, 112, 1);
+    width: 400px;
+}
+
+.section4-second-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.section4-three p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+    color: rgba(53, 65, 127, 1);
+}
+
+.section4-three small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: rgba(83, 86, 112, 1);
+    width: 400px;
+}
+
+.section4-three-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.section4-four p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+    color: rgba(53, 65, 127, 1);
+}
+
+.section4-four small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: rgba(83, 86, 112, 1);
+    width: 400px;
+}
+
+.section4-four-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.section4-five p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+    color: rgba(53, 65, 127, 1);
+}
+
+.section4-five small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: rgba(83, 86, 112, 1);
+}
+
+.section4-five-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.section4-six p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 24px;
+    color: rgba(53, 65, 127, 1);
+}
+
+.section4-six small {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    color: rgba(83, 86, 112, 1);
+}
+
+.section4-six-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.section4-six {
+    margin-left: 110px;
+}
+
+.section4-6 {
+    padding: 2% 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section4-btn button {
+    background-color: white;
+    border: 1px solid rgba(30, 116, 236, 1);
+    color: rgba(30, 116, 236, 1);
+    padding: 11px 50px;
+    font-size: 20px;
+}
+
+.section4-btn-2 button {
+    background-color: rgba(30, 116, 236, 1);
+    border: 1px solid rgba(30, 116, 236, 1);
+    color: white;
+    padding: 11px 28px;
+    font-size: 20px;
+}
+
+.section4-div-btn {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}

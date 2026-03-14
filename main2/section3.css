@@ -1,0 +1,42 @@
+#section3 {
+    padding: 2% 0px;
+    background-image: url(./unsplash_g1Kr4Ozfoac.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+.section3-text a {
+    color: rgba(221, 221, 226, 1);
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+}
+
+.section3-text h1 {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 48px;
+}
+
+.section3-btn button {
+    color: white;
+    background-color: rgba(30, 116, 236, 1);
+    padding: 11px 30px;
+    font-size: 18px;
+    border: 1px solid rgba(30, 116, 236, 1);
+}
+
+.section3-text {
+    margin-left: 300px;
+    padding: 18% 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section3-btn {
+    padding: 2% 0px;
+}

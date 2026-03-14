@@ -1,0 +1,120 @@
+#section2 {
+    padding: 7% 0px;
+}
+
+.section2-div-main {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section2-div {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.section2-div a {
+    color: rgba(53, 65, 127, 1);
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 27px;
+}
+
+.section2-div h1 {
+    color: rgba(3, 17, 95, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 54px;
+    width: 600px;
+}
+
+.section2-main {
+    padding: 6% 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.section2-first {
+    width: 415px;
+    height: 560px;
+    background-color: rgba(248, 249, 249, 1);
+}
+
+.section2-first-text h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section2-first-text small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    width: 350px;
+}
+
+.section2-first-text {
+    padding: 6% 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 30px;
+}
+
+.section2-second {
+    width: 415px;
+    height: 560px;
+    background-color: rgba(248, 249, 249, 1);
+}
+
+.section2-second-text h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section2-second-text small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    width: 350px;
+}
+
+.section2-second-text {
+    padding: 6% 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 30px;
+}
+
+.section2-three {
+    width: 415px;
+    height: 560px;
+    background-color: rgba(248, 249, 249, 1);
+}
+
+.section2-three-text h1 {
+    color: rgba(30, 116, 236, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 22px;
+}
+
+.section2-three-text small {
+    color: rgba(83, 86, 112, 1);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 15px;
+    width: 350px;
+}
+
+.section2-three-text {
+    padding: 6% 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-left: 30px;
+}
+
+.section2-dots {
+    text-align: center;
+}
